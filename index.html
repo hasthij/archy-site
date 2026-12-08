@@ -227,6 +227,37 @@
     </div>
   </section>
 
+  <!-- Why Archy -->
+  <section class="band band--white" id="why" aria-labelledby="why-title">
+    <div class="wrap section">
+      <div class="section__head" data-reveal>
+        <p class="eyebrow">WHY ARCHY</p>
+        <h2 class="section__title" id="why-title">A clipper that stays <span class="muted">out of your way.</span></h2>
+      </div>
+      <div class="why">
+        <div class="why__table" data-reveal>
+          <table class="vs">
+            <caption class="sr-only">Archy compared with many other game clippers</caption>
+            <thead><tr><th scope="col"></th><th scope="col" class="vs__us">Archy</th><th scope="col">Many other clippers</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Account</th><td class="vs__us">None</td><td>Often required</td></tr>
+              <tr><th scope="row">Your clips</th><td class="vs__us">Stay on your PC</td><td>Often uploaded first</td></tr>
+              <tr><th scope="row">Inside your game</th><td class="vs__us">Never injected</td><td>Overlays and hooks are common</td></tr>
+              <tr><th scope="row">When no game is open</th><td class="vs__us">Records nothing</td><td>Often keeps running</td></tr>
+              <tr><th scope="row">Price</th><td class="vs__us">Free, GPL-3.0</td><td>Free tier, paid extras</td></tr>
+              <tr><th scope="row">Source code</th><td class="vs__us">Public on GitHub</td><td>Often closed</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <ol class="why__list" data-reveal-group>
+          <li><b>01</b><div><h3>It never misses the moment.</h3><p>The last 30 seconds are always buffered, so you clip what just happened instead of what you remembered to record.</p></div></li>
+          <li><b>02</b><div><h3>Your game keeps its frames.</h3><p>Encoding runs on the graphics chip's own video engine, for about 2–3% FPS cost in our Roblox measurement.</p></div></li>
+          <li><b>03</b><div><h3>You can check every claim.</h3><p>The whole app is open source. If we say nothing is uploaded, you can read the code that proves it.</p></div></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
   <!-- How it works -->
   <section class="wrap section" id="steps" aria-labelledby="steps-title">
     <div class="section__head" data-reveal>
@@ -256,6 +287,31 @@
     <p class="steps__more" data-reveal><a class="btn btn--outline btn--sm" href="how-to.html"><span class="btn__label">Read the full how-to guide</span></a></p>
   </section>
 
+  <!-- Quick reference -->
+  <section class="wrap section" id="reference" aria-labelledby="reference-title">
+    <div class="ways">
+      <div class="ways__copy" data-reveal>
+        <p class="eyebrow">HOW TO USE IT</p>
+        <h2 class="section__title" id="reference-title">Every way to clip, on one card.</h2>
+        <p>Install, open a game, play. That's the whole setup. Every key, phrase and clip length can be changed in Archy's settings.</p>
+        <a class="btn btn--outline btn--sm" href="how-to.html"><span class="btn__label">Full how-to guide</span></a>
+      </div>
+      <div class="ways__box" data-reveal>
+        <table class="hk">
+          <caption class="sr-only">Default ways to save a clip</caption>
+          <thead><tr><th scope="col">Do this</th><th scope="col">You get</th></tr></thead>
+          <tbody>
+            <tr><td><kbd>F8</kbd></td><td>The last 30 seconds, saved and copied</td></tr>
+            <tr><td><kbd>Shift</kbd> + <kbd>F8</kbd></td><td>The last 60 seconds</td></tr>
+            <tr><td>“Archer, clip that”</td><td>The last 30 seconds, hands-free</td></tr>
+            <tr><td>“Archer, clip the last minute”</td><td>The last 60 seconds, hands-free</td></tr>
+            <tr><td>Open a clip in the editor</td><td>Trim, caption, then export MP4, GIF or MP3</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
   <!-- Specs -->
   <section class="band band--white" id="specs" aria-labelledby="specs-title">
     <div class="wrap section">
@@ -278,6 +334,47 @@
     </div>
   </section>
 
+  <!-- Trust -->
+  <section class="wrap section" id="trust" aria-labelledby="trust-title">
+    <div class="section__head" data-reveal>
+      <p class="eyebrow">TRUST</p>
+      <h2 class="section__title" id="trust-title">Don't take our word for it. <span class="muted">Read the code.</span></h2>
+    </div>
+    <div class="bento">
+      <article class="card" data-reveal>
+        <p class="eyebrow">OPEN SOURCE</p>
+        <h3 class="card__title">Every line is public.</h3>
+        <p>Archy is GPL-3.0 on <a href="https://github.com/hasthij/Archy">GitHub</a>. Read it, build it yourself, or fork it.</p>
+      </article>
+      <article class="card" data-reveal>
+        <p class="eyebrow">PUBLIC RELEASES</p>
+        <h3 class="card__title">Every build, every change.</h3>
+        <p>Installers come from the GitHub releases page only, with a written <a href="changelog.html">changelog</a> for each version.</p>
+      </article>
+      <article class="card" data-reveal>
+        <p class="eyebrow">NO TELEMETRY</p>
+        <h3 class="card__title">Nothing to leak.</h3>
+        <p>No account, no server, no uploads. The one optional network call is an update check against GitHub. See the <a href="privacy.html">privacy policy</a>.</p>
+      </article>
+      <article class="card card--wide" data-reveal>
+        <div class="card__copy">
+          <p class="eyebrow">HONEST ABOUT THE ROUGH EDGES</p>
+          <h3 class="card__title">New, free and not code-signed yet.</h3>
+          <p>Archy is young, so there's no wall of testimonials here, and we won't invent one. The installer isn't code-signed, so Windows SmartScreen may warn you; the <a href="troubleshooting.html">help page</a> explains why and how to get past it. What we can show is the code and the open issue tracker.</p>
+        </div>
+        <div class="trust__links">
+          <a class="btn btn--outline btn--sm" href="https://github.com/hasthij/Archy"><span class="btn__label">Browse the source</span></a>
+          <a class="btn btn--outline btn--sm" href="https://github.com/hasthij/Archy/issues"><span class="btn__label">See open issues</span></a>
+        </div>
+      </article>
+      <article class="card" data-reveal>
+        <p class="eyebrow">ANTI-CHEAT</p>
+        <h3 class="card__title">Reads from the outside.</h3>
+        <p>Windows' own capture reads the picture. Nothing is injected into your game, so anti-cheat has nothing to object to.</p>
+      </article>
+    </div>
+  </section>
+
   <!-- CTA band -->
   <section class="cta" aria-labelledby="cta-title">
     <div class="wrap cta__inner">
@@ -291,6 +388,34 @@
           <span class="btn__icon" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M8 2v8M4 6.5 8 10.5l4-4"/></svg><svg viewBox="0 0 16 16"><path d="M8 2v8M4 6.5 8 10.5l4-4"/></svg><i></i></span>
         </a>
         <p class="cta__meta">Free · Open source (GPL-3.0) · ~15 MB installer</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testers -->
+  <section class="band band--white" id="testers" aria-labelledby="testers-title">
+    <div class="wrap section">
+      <div class="testers" data-reveal>
+        <div class="testers__copy">
+          <p class="eyebrow">TESTERS WANTED</p>
+          <h2 class="section__title" id="testers-title">Break it. <span class="muted">Then tell us.</span></h2>
+          <p>Every GPU, game and microphone behaves a little differently, and Archy is still young. If you play something we haven't tried, your bug report is the most useful thing you can send.</p>
+          <div class="testers__actions">
+            <a class="btn btn--accent btn--lg" href="https://github.com/hasthij/Archy/issues/new"><span class="btn__label">Report a bug</span></a>
+            <a class="btn btn--outline btn--lg" href="troubleshooting.html"><span class="btn__label">Check the help page first</span></a>
+          </div>
+        </div>
+        <div class="testers__panel">
+          <p class="eyebrow eyebrow--dark">WORTH TRYING</p>
+          <ul class="checks">
+            <li>An exclusive-fullscreen game, with capture set to Auto</li>
+            <li>HEVC or AV1 on your own GPU</li>
+            <li>Voice calibration with your usual microphone</li>
+            <li>A long session, then a clip from the very end</li>
+            <li>A game that never crashed before Archy did</li>
+          </ul>
+          <p class="testers__tip"><b>Include in your report:</b> Archy version, graphics card, the game, and the capture method you used.</p>
+        </div>
       </div>
     </div>
   </section>

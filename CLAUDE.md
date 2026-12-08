@@ -121,6 +121,7 @@ state, keyframes play the loop, `[data-live]` blocks pause off screen.
   from the mock-UI scenes of `C:/Main/Archy/promo/archy-promo-desktop.mp4`. `main.js`
   plays them only on screen and never with reduced motion (poster stays). CSP has `media-src 'self'`.
   Swap in real app recordings later at the same 5:4 size (750×600).
+- Home page also has Why Archy (comparison table), How to use (hotkey card), Trust (no fake testimonials: open-source proof) and Testers wanted sections (Dec 2026).
 - Local preview: `python -m http.server 8787` in the repo root.
 
 ## Working rules
