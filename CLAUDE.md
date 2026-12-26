@@ -1,6 +1,6 @@
 # archy-site — the landing page for Archy
 
-Archy is a free, open-source (GPL-3.0), local-first game clipper for Windows:
+Archy is a free, open-source (Apache-2.0), local-first game clipper for Windows:
 https://github.com/hasthij/Archy. This repo is ONLY its website, hosted on
 **Vercel** (static, no build; the user moved off GitHub Pages and Cloudflare Pages in Nov 2026).
 Live URL: `https://archy-site-eta.vercel.app/` (project `hasthi-j/archy-site`). Canonical, OG, sitemap and
