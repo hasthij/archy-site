@@ -41,7 +41,7 @@
     <nav class="site-nav" aria-label="Main">
       <a href="#features">Features</a>
       <a href="how-to.html">How to clip</a>
-      <a href="#specs">Specs</a>
+      <a href="editor.html">Editor</a>
       <a href="troubleshooting.html">Help</a>
       <a href="https://github.com/hasthij/Archy">Source</a>
     </nav>
@@ -204,11 +204,13 @@
         <div class="card__copy">
           <p class="eyebrow">BUILT-IN EDITOR</p>
           <h3 class="card__title">Trim it, caption it, send it.</h3>
-          <p>Cut out the waiting, split and rearrange parts, add text, images, drawings or music, balance each audio source, then export an MP4, GIF or MP3, or copy it to the clipboard. With undo, of course.</p>
+          <p>A magnetic multi-clip timeline with zooms, a 3D camera, freeze frames, auto captions made on your PC, transitions, animated text and background removal. Export an MP4, GIF or MP3, or copy it to the clipboard.</p>
         </div>
         <div class="tl" aria-hidden="true">
           <div class="tl__ruler"><span>0:00</span><span>0:10</span><span>0:20</span><span>0:30</span></div>
           <div class="tl__track tl__track--video"><span class="tl__clip"><i class="tl__handle"></i><i class="tl__handle tl__handle--r"></i></span></div>
+          <div class="tl__track"><span class="tl__item tl__item--zoom">ZOOM · 2×</span></div>
+          <div class="tl__track"><span class="tl__item tl__item--caption">CAPTIONS</span></div>
           <div class="tl__track"><span class="tl__item tl__item--text">TEXT · “1v4 CLUTCH”</span></div>
           <div class="tl__track"><span class="tl__item tl__item--music">MUSIC</span></div>
           <i class="tl__head"></i>
@@ -312,25 +314,20 @@
     </div>
   </section>
 
-  <!-- Specs -->
-  <section class="band band--white" id="specs" aria-labelledby="specs-title">
+  <!-- Editor showcase -->
+  <section class="band band--white" id="editor" aria-labelledby="editor-title">
     <div class="wrap section">
       <div class="section__head" data-reveal>
-        <p class="eyebrow">THE DETAILS</p>
-        <h2 class="section__title" id="specs-title">Specs</h2>
+        <p class="eyebrow">INSIDE THE EDITOR</p>
+        <h2 class="section__title" id="editor-title">Cut it like you mean it. <span class="muted">No second app.</span></h2>
       </div>
-      <dl class="specs" data-reveal-group>
-        <div class="spec"><dt>ENCODING</dt><dd>NVIDIA NVENC, Intel Quick Sync or AMD AMF, on your graphics chip's own video engine</dd></div>
-        <div class="spec"><dt>FORMATS</dt><dd>H.264, HEVC or AV1 in MP4 · 360p to 1440p · 24 to 144 fps</dd></div>
-        <div class="spec"><dt>FILE SIZE</dt><dd>About 19 MB per 30 s clip at 720p, or a Discord quality that fits the 10 MB limit</dd></div>
-        <div class="spec"><dt>HOTKEYS</dt><dd><kbd>F8</kbd> saves the last 30 s, <kbd>Shift</kbd>+<kbd>F8</kbd> the last 60 s · every key, phrase and length can be changed</dd></div>
-        <div class="spec"><dt>VOICE</dt><dd>“Archer, clip that” or “Archer, clip the last minute” · on-device, calibrates to your voice</dd></div>
-        <div class="spec"><dt>AUDIO</dt><dd>Everything you heard, plus the game, Discord, your mic and other apps on their own tracks</dd></div>
-        <div class="spec"><dt>CAPTURE</dt><dd>Game window or whole screen · Windows Graphics Capture, or Desktop Duplication for exclusive fullscreen · nothing injected</dd></div>
-        <div class="spec"><dt>EDITOR</dt><dd>Trim, split, rearrange, text, images, drawings, music, per-source volume, undo · export MP4, GIF or MP3, or copy</dd></div>
-        <div class="spec"><dt>PRIVACY</dt><dd>No account, no uploads, no telemetry · checks GitHub for updates only if you let it</dd></div>
-        <div class="spec"><dt>SYSTEM</dt><dd>Windows 10 version 2004 or newer, or Windows 11, 64-bit · installs without admin rights</dd></div>
-      </dl>
+      <div data-reveal><a class="appshot" href="media/editor-full.webp"><img src="media/editor-full.webp" width="1800" height="1250" loading="lazy" decoding="async" alt="The Archy editor: tool tabs, video preview, audio mixer and timeline"></a></div>
+      <ul class="appshots" data-reveal-group>
+        <li><figure><a class="appshot" href="media/editor-captions.webp"><img src="media/editor-captions.webp" width="1320" height="727" loading="lazy" decoding="async" alt="Caption settings and a captioned video preview"></a><figcaption><h3>Captions</h3><p>Written on your PC, speakers told apart, every line editable.</p></figcaption></figure></li>
+        <li><figure><a class="appshot" href="media/editor-transitions.webp"><img src="media/editor-transitions.webp" width="1320" height="727" loading="lazy" decoding="async" alt="Transition tiles for a cut between two clips"></a><figcaption><h3>Transitions</h3><p>Crossfade, dips, slides, zooms and wipes, previewed on the tile.</p></figcaption></figure></li>
+        <li><figure><a class="appshot" href="media/editor-hide.webp"><img src="media/editor-hide.webp" width="1320" height="727" loading="lazy" decoding="async" alt="A blur box over part of the video preview"></a><figcaption><h3>Cover-ups</h3><p>Blur, mosaic, black box or spotlight, and it can follow.</p></figcaption></figure></li>
+      </ul>
+      <p class="editor-more__cta" data-reveal><a class="btn btn--outline btn--sm" href="editor.html"><span class="btn__label">See the whole editor</span></a></p>
     </div>
   </section>
 

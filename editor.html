@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Archy editor · Archy</title>
+<meta name="description" content="The video editor built into Archy: multi-clip timeline, captions made on your PC, text, transitions, zooms, 3D camera, cover-ups and MP4, GIF or MP3 export.">
+<link rel="canonical" href="https://archy-site-eta.vercel.app/editor.html">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#FFFFFF" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0E1320" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="favicon.ico?v=2" sizes="any">
+<link rel="icon" href="brand/archy-icon.svg?v=2" type="image/svg+xml">
+<link rel="icon" href="icon.png?v=2" type="image/png">
+<link rel="apple-touch-icon" href="brand/archy-icon-512.png?v=2">
+<meta property="og:type" content="website">
+<meta property="og:title" content="The Archy editor · Archy">
+<meta property="og:description" content="The video editor built into Archy: multi-clip timeline, captions made on your PC, text, transitions, zooms, 3D camera, cover-ups and MP4, GIF or MP3 export.">
+<meta property="og:url" content="https://archy-site-eta.vercel.app/editor.html">
+<meta property="og:image" content="https://archy-site-eta.vercel.app/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="fonts/archivo-latin-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+<script src="main.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap site-header__inner">
+    <a class="wordmark" href="index.html" aria-label="Archy home"><img class="wordmark__icon" src="brand/archy-icon.svg?v=2" alt="" width="28" height="28">ARCHY<span class="wordmark__dot">.</span></a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="index.html#features">Features</a>
+      <a href="how-to.html">How to clip</a>
+      <a href="editor.html" aria-current="page">Editor</a>
+      <a href="troubleshooting.html">Help</a>
+      <a href="https://github.com/hasthij/Archy">Source</a>
+    </nav>
+    <a class="btn btn--ink btn--sm" href="download.html">
+      <span class="btn__label">Download<span class="hide-sm"> · Windows</span></span>
+      <span class="btn__icon" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M8 2v8M4 6.5 8 10.5l4-4"/></svg><svg viewBox="0 0 16 16"><path d="M8 2v8M4 6.5 8 10.5l4-4"/></svg><i></i></span>
+    </a>
+  </div>
+  <div class="progress" aria-hidden="true"></div>
+</header>
+
+<main id="main" class="wrap section editor-page">
+  <p class="eyebrow">THE ARCHY EDITOR · BUILT IN, FREE</p>
+  <h1 class="section__title page__title">Cut it like you mean it.</h1>
+  <p class="prose__lede page__lede">Open any clip and edit it right there: cut, caption, zoom, cover up and export. No second app, no watermark step, nothing uploaded.</p>
+  <figure class="editor-hero">
+    <a class="appshot" href="media/editor-full.webp"><img src="media/editor-full.webp" width="1800" height="1250" decoding="async" alt="The Archy editor: tool tabs, video preview, audio mixer and timeline"></a>
+    <figcaption>The real editor. Tap any picture to see it full size.</figcaption>
+  </figure>
+
+  <section class="feature" id="timeline" aria-labelledby="timeline-title">
+    <div class="feature__copy" data-reveal>
+      <p class="eyebrow">TIMELINE</p>
+      <h2 class="feature__title" id="timeline-title">Several clips. One cut.</h2>
+      <p>Drop clips, images, videos and sounds on one timeline and arrange them until the moment lands.</p>
+      <ul><li>Split, delete, snap and a magnet that closes gaps</li><li>Separate rows for captions, text, images, cover-ups and overlays</li><li>Freeze frames, detached audio, undo, redo and version history</li></ul>
+    </div>
+    <div class="feature__shot" data-reveal><a class="appshot" href="media/editor-timeline.webp"><img src="media/editor-timeline.webp" width="1800" height="415" loading="lazy" decoding="async" alt="Archy editor timeline with three cuts, two caption blocks and a text block"></a></div>
+  </section>
+  <section class="feature" id="captions" aria-labelledby="captions-title">
+    <div class="feature__copy" data-reveal>
+      <p class="eyebrow">CAPTIONS</p>
+      <h2 class="feature__title" id="captions-title">Captions written on your PC.</h2>
+      <p>Archy listens to the clip and writes the lines itself. Nothing is uploaded; the speech model is a one-time download.</p>
+      <ul><li>Tells speakers apart and lets you rename them</li><li>Can listen to voices only, so game sound does not drown the speech</li><li>Every line editable, and a Bleep tab that can skip single words</li></ul>
+    </div>
+    <div class="feature__shot" data-reveal><a class="appshot" href="media/editor-captions.webp"><img src="media/editor-captions.webp" width="1320" height="727" loading="lazy" decoding="async" alt="Caption settings beside a preview with a speaker-labelled caption on the video"></a></div>
+  </section>
+  <section class="feature" id="text" aria-labelledby="text-title">
+    <div class="feature__copy" data-reveal>
+      <p class="eyebrow">TEXT</p>
+      <h2 class="feature__title" id="text-title">Say it in big letters.</h2>
+      <p>Pick a style, type, and drag it where it belongs.</p>
+      <ul><li>Ready-made styles, animated text and stickers</li><li>Built-in fonts or your own .ttf and .otf</li><li>Save a look and use it again</li></ul>
+    </div>
+    <div class="feature__shot" data-reveal><a class="appshot" href="media/editor-text.webp"><img src="media/editor-text.webp" width="1320" height="727" loading="lazy" decoding="async" alt="Grid of text styles beside a preview reading CLUTCH"></a></div>
+  </section>
+  <section class="feature" id="transitions" aria-labelledby="transitions-title">
+    <div class="feature__copy" data-reveal>
+      <p class="eyebrow">TRANSITIONS</p>
+      <h2 class="feature__title" id="transitions-title">Cuts that move.</h2>
+      <p>Pick a cut, pick a transition, set how long it runs.</p>
+      <ul><li>Crossfade, dip to black or white, slide, zoom and wipe</li><li>Each tile plays a preview before you choose</li><li>Animations for how clips and text come in and go out</li></ul>
+    </div>
+    <div class="feature__shot" data-reveal><a class="appshot" href="media/editor-transitions.webp"><img src="media/editor-transitions.webp" width="1320" height="727" loading="lazy" decoding="async" alt="Transition tiles for a cut between two clips"></a></div>
+  </section>
+  <section class="feature" id="camera" aria-labelledby="camera-title">
+    <div class="feature__copy" data-reveal>
+      <p class="eyebrow">CAMERA AND ZOOM</p>
+      <h2 class="feature__title" id="camera-title">Point at the play.</h2>
+      <p>Zoom in on the kill, or move the whole picture like a camera.</p>
+      <ul><li>Zoom blocks on their own row, each with its own aim spot, level and speed</li><li>Slow push-in, pull back, drift and sway moves</li><li>Or place your own keys and let the camera glide between them</li></ul>
+    </div>
+    <div class="feature__shot" data-reveal><a class="appshot" href="media/editor-camera.webp"><img src="media/editor-camera.webp" width="1320" height="727" loading="lazy" decoding="async" alt="3D camera panel with ready-made moves and sliders"></a></div>
+  </section>
+  <section class="feature" id="hide" aria-labelledby="hide-title">
+    <div class="feature__copy" data-reveal>
+      <p class="eyebrow">HIDE THINGS</p>
+      <h2 class="feature__title" id="hide-title">Cover what is not yours to share.</h2>
+      <p>A name in the kill feed, a chat box, a face: put a cover-up over it.</p>
+      <ul><li>Blur, mosaic, black box or spotlight</li><li>Make it follow something or move</li><li>Background removal for images and videos, with a restore and erase brush</li></ul>
+    </div>
+    <div class="feature__shot" data-reveal><a class="appshot" href="media/editor-hide.webp"><img src="media/editor-hide.webp" width="1320" height="727" loading="lazy" decoding="async" alt="A blur box placed over part of the video preview"></a></div>
+  </section>
+
+  <section class="editor-more" aria-labelledby="more-title">
+    <div class="section__head" data-reveal>
+      <p class="eyebrow">AND THE REST</p>
+      <h2 class="section__title" id="more-title">Also in the box.</h2>
+    </div>
+    <dl class="specs" data-reveal-group>
+      <div class="spec"><dt>AUDIO</dt><dd>Volume for each recorded source, mute and solo, mic noise suppression, preview sync</dd></div>
+      <div class="spec"><dt>CROP</dt><dd>Free crop or a preset shape</dd></div>
+      <div class="spec"><dt>DRAW</dt><dd>Draw straight onto the video</dd></div>
+      <div class="spec"><dt>MEDIA</dt><dd>Add images, videos, GIFs and sounds; long videos and songs open a trimmer</dd></div>
+      <div class="spec"><dt>PROJECTS</dt><dd>Save a project, change the clip, go back to any earlier version</dd></div>
+      <div class="spec"><dt>FIND A TOOL</dt><dd>Search for a control and Archy opens the right tab and highlights it</dd></div>
+      <div class="spec"><dt>EXPORT</dt><dd>MP4, GIF or MP3, save it or copy it to the clipboard</dd></div>
+    </dl>
+    <p class="editor-more__cta"><a class="btn btn--accent btn--lg" href="download.html"><span class="btn__label">Download Archy</span><span class="btn__icon" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M8 2v8M4 6.5 8 10.5l4-4"/></svg><svg viewBox="0 0 16 16"><path d="M8 2v8M4 6.5 8 10.5l4-4"/></svg><i></i></span></a></p>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap site-footer__inner">
+    <div class="site-footer__brand">
+      <a class="wordmark" href="index.html" aria-label="Archy home"><img class="wordmark__icon" src="brand/archy-icon.svg?v=2" alt="" width="28" height="28">ARCHY<span class="wordmark__dot">.</span></a>
+      <p>Free, open-source, local-first game clipper for Windows.</p>
+    </div>
+    <ul class="site-footer__links">
+      <li><a href="download.html">Download</a></li>
+      <li><a href="how-to.html">How to clip</a></li>
+      <li><a href="troubleshooting.html">Troubleshooting</a></li>
+      <li><a href="changelog.html">Changelog</a></li>
+      <li><a href="https://github.com/hasthij/Archy">GitHub</a></li>
+      <li><a href="https://github.com/hasthij/Archy/blob/main/LICENSE">Licence (Apache-2.0)</a></li>
+      <li><a href="https://github.com/hasthij/Archy/issues">Report a bug</a></li>
+      <li><a href="privacy.html">Privacy</a></li>
+    </ul>
+    <p class="site-footer__small">Made by Hasthi. This site has no cookies and no ads; visits are only counted anonymously. <a href="privacy.html">Privacy policy</a></p>
+  </div>
+</footer>
+</body>
+</html>

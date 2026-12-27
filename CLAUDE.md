@@ -90,8 +90,8 @@ The user wanted a page that sells and markets the product, not a mockup copy. He
 "Never miss the clip."; hero is an animated demo (game -> rolling buffer -> F8 -> "Clip saved"
 toast), then a ticker, a bento feature grid (performance trace, voice waveform, audio meters,
 Discord size squeeze, capture method, editor timeline, privacy), a struck-through "Free means
-free" band, steps, specs, CTA, FAQ. Copy reflects released v0.7.x only; do NOT advertise 0.8.0
-(the "Hybrid: Rail" UI) until it is released. Animation base styles are the finished still
+free" band, steps, specs, CTA, FAQ. Copy reflects released versions only (1.1.7 as of Dec 2026): check
+`changelog.html` and the app repo before claiming a feature. Animation base styles are the finished still
 state, keyframes play the loop, `[data-live]` blocks pause off screen.
 - Download links: exe stays `releases/latest/download/Archy-Setup.exe`. The zip is not attached to
   every release (v0.7.2 has none), so `main.js` asks `api.github.com` (CSP `connect-src`, disclosed
@@ -122,6 +122,9 @@ state, keyframes play the loop, `[data-live]` blocks pause off screen.
   plays them only on screen and never with reduced motion (poster stays). CSP has `media-src 'self'`.
   Swap in real app recordings later at the same 5:4 size (750×600).
 - Home page also has Why Archy (comparison table), How to use (hotkey card), Trust (no fake testimonials: open-source proof) and Testers wanted sections (Dec 2026).
+- Dec 2026: the home Specs table and text-only editor list were replaced by a screenshot showcase (`#editor`);
+  the full editor tour lives in `editor.html`, which is the "Editor" nav tab on every page (there is no Specs tab).
+  Its `media/editor-*.webp` shots are the real app UI running a sample clip; reshoot them when the editor changes.
 - Local preview: `python -m http.server 8787` in the repo root.
 
 ## Working rules
