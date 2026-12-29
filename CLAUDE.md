@@ -127,6 +127,14 @@ state, keyframes play the loop, `[data-live]` blocks pause off screen.
   Its `media/editor-*.webp` shots are the real app UI running a sample clip; reshoot them when the editor changes.
 - Local preview: `python -m http.server 8787` in the repo root.
 
+## 3D (Dec 2026, user asked for a livelier, more professional page with 3D)
+
+- CSS 3D plus a little JS, no libraries (CSP). The "3D" block at the end of `styles.css`: angled, layered hero
+  demo with buffered frames behind it, pointer tilt on cards/steps (`.tilt`, added by `main.js` on mouse only),
+  scroll-driven `[data-rise]` screenshot, extruded F8 key in the CTA.
+- Reduced motion keeps the still 3D angle and drops all movement. Keep `overflow`, `isolation`, `clip-path` and
+  `filter` off `preserve-3d` elements: each flattens the depth.
+
 ## Working rules
 
 - Commit with plain imperative messages; ask before pushing anything new public.

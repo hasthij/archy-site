@@ -1120,3 +1120,131 @@ kbd {
   .feature, .feature:nth-of-type(even) { grid-template-columns: 1fr; gap: 24px; padding: 40px 0; }
   .feature:nth-of-type(even) .feature__shot { order: 0; }
 }
+
+/* ---------- 3D ---------- */
+/* Hero: the recorder sits at an angle, its parts on separate depth layers, with the
+   buffered footage stacked behind it. */
+#main { overflow-x: clip; }
+.demo { position: relative; z-index: 0; }
+.ticker { position: relative; z-index: 1; }
+@media (min-width: 1048px) { .demo { margin-bottom: 96px; } }
+.demo::before {
+  content: ""; position: absolute; z-index: -1; left: -10%; right: -10%; bottom: -84px; height: 240px;
+  background:
+    repeating-linear-gradient(90deg, var(--rule-2) 0 1px, transparent 1px 48px),
+    repeating-linear-gradient(0deg, var(--rule-2) 0 1px, transparent 1px 48px);
+  -webkit-mask-image: radial-gradient(60% 90% at 50% 70%, #000, transparent);
+  mask-image: radial-gradient(60% 90% at 50% 70%, #000, transparent);
+  transform: perspective(520px) rotateX(64deg);
+  transform-origin: bottom;
+}
+.demo__stack {
+  --rx0: 7; --ry0: -15;
+  position: relative;
+  transform: perspective(1500px) translate3d(0, calc(var(--py, 0) * 1px), 0)
+    rotateX(calc((var(--rx0) + var(--rx, 0)) * 1deg)) rotateY(calc((var(--ry0) + var(--ry, 0)) * 1deg));
+  transform-style: preserve-3d;
+}
+.demo__screen, .demo__rail, .demo__slot, .demo__key { transform-style: preserve-3d; }
+.demo__screen { overflow: visible; }
+.demo__bar { transform: translateZ(14px); }
+.demo__tiles { transform: translateZ(30px); }
+.demo__rail { transform: translateZ(22px); box-shadow: 0 40px 50px -34px rgba(14, 19, 32, .65); }
+.demo__key { transform: translateZ(30px); }
+.demo__key kbd { box-shadow: 0 6px 0 #05070D; animation-name: key-press-3d; }
+.demo__toast { animation-name: demo-toast-3d; transform: translateZ(70px); box-shadow: 0 22px 30px -16px rgba(0, 0, 0, .7); }
+@keyframes key-press-3d {
+  0%, 57% { transform: none; background: #1B2438; box-shadow: 0 6px 0 #05070D; }
+  59%, 64% { transform: translateY(5px); background: var(--accent); color: #fff; box-shadow: 0 1px 0 #05070D; }
+  72%, 100% { transform: none; background: #1B2438; box-shadow: 0 6px 0 #05070D; }
+}
+@keyframes demo-toast-3d {
+  0%, 60% { opacity: 0; transform: translate3d(0, 10px, 0); }
+  67%, 90% { opacity: 1; transform: translate3d(0, 0, 70px); }
+  96%, 100% { opacity: 0; transform: translate3d(0, -10px, 90px); }
+}
+.demo__frames { position: absolute; inset: 0; transform-style: preserve-3d; pointer-events: none; }
+.demo__frames i {
+  position: absolute; inset: 0;
+  border: 2px solid var(--accent); background: rgba(47, 111, 235, .07);
+  opacity: calc(.85 - var(--k) * .2);
+  transform: translate3d(calc(var(--k) * 16px), calc(var(--k) * -16px), calc(var(--k) * -60px));
+  animation: frames-back 4.5s linear infinite;
+  animation-delay: calc(var(--k) * -1.5s);
+}
+.demo__frames i:nth-child(1) { --k: 1; }
+.demo__frames i:nth-child(2) { --k: 2; }
+.demo__frames i:nth-child(3) { --k: 3; }
+@keyframes frames-back {
+  0% { opacity: 0; transform: translate3d(0, 0, -4px); }
+  15% { opacity: .85; }
+  100% { opacity: 0; transform: translate3d(56px, -56px, -210px); }
+}
+.demo.is-paused .demo__frames i { animation-play-state: paused; }
+@media (max-width: 720px) {
+  .demo__stack { --rx0: 4; --ry0: -7; margin-right: 14px; }
+  .demo__frames i { transform: translate3d(calc(var(--k) * 8px), calc(var(--k) * -10px), calc(var(--k) * -40px)); }
+}
+
+@media (max-width: 420px) { .demo__bar { font-size: 11px; letter-spacing: .02em; white-space: nowrap; } }
+
+/* Cards and steps tilt toward the pointer; their contents lift off the surface.
+   The spotlight is a background layer: isolation or a z-index overlay would flatten the 3D. */
+.card {
+  isolation: auto;
+  background-image: radial-gradient(420px circle at var(--mx, 50%) var(--my, 50%), var(--spot, transparent), transparent 62%);
+}
+.card::after { content: none; }
+.card:hover { --spot: rgba(47, 111, 235, .15); }
+.tilt, .motion .tilt.is-in {
+  transform: perspective(900px) rotateX(calc(var(--tx, 0) * 1deg)) rotateY(calc((var(--ty, 0) + var(--ty0, 0)) * 1deg));
+  transform-style: preserve-3d;
+  transition: transform .6s var(--ease-out), opacity .9s var(--ease-out), border-color .3s, box-shadow .4s;
+  transition-delay: 0s, var(--delay, 0s), 0s, 0s; /* stagger the fade, not the tilt */
+}
+.tilt > * { transition: translate .45s var(--ease-out); }
+.tilt:hover > * { translate: 0 0 28px; }
+.card.tilt:hover, .testers__panel.tilt:hover { box-shadow: 0 30px 44px -30px rgba(14, 19, 32, .5); }
+.motion .tilt.is-in:hover, .motion .tilt:hover { transition-delay: 0s; transition-duration: .18s, .9s, .3s, .4s; }
+
+/* Editor screenshots */
+[data-rise] {
+  transform: perspective(1600px) rotateX(calc(var(--rise, 0) * 1deg));
+  transform-origin: 50% 100%;
+  box-shadow: 0 50px 60px -44px rgba(14, 19, 32, .6);
+}
+@media (min-width: 901px) {
+  .appshots li:nth-child(1) figure { --ty0: 11; }
+  .appshots li:nth-child(3) figure { --ty0: -11; }
+  .appshots figure { transform: perspective(900px) rotateY(calc(var(--ty0, 0) * 1deg)); }
+  .appshots figure.tilt:hover { --ty0: 0; }
+  .feature__shot .appshot { transform: perspective(1400px) rotateY(8deg); transition: transform .6s var(--ease-out), border-color .3s; box-shadow: 0 34px 44px -34px rgba(14, 19, 32, .55); }
+  .feature:nth-of-type(odd) .feature__shot .appshot { transform: perspective(1400px) rotateY(-8deg); }
+  .feature__shot .appshot:hover, .feature__shot .appshot:focus-visible { transform: perspective(1400px) rotateY(0); }
+}
+
+/* CTA: the key itself, extruded in solid steps */
+.keycap { perspective: 700px; flex: none; }
+.keycap span {
+  display: grid; place-items: center; width: 140px; height: 140px;
+  background: #E9EEF7; color: #0E1320; font: 600 40px/1 var(--mono);
+  border: 12px solid #fff; border-right-color: #F4F6F9; border-bottom-color: #DCE1EA;
+  box-shadow: -2px 3px 0 #B5C8F5, -4px 6px 0 #B0C4F4, -6px 9px 0 #AAC0F3, -8px 12px 0 #A4BBF2,
+    -10px 15px 0 #9EB7F1, -12px 18px 0 #98B2F0, -14px 21px 0 #16336F, -34px 54px 40px -10px rgba(5, 12, 33, .45);
+  transform: rotateX(42deg) rotateZ(24deg);
+  animation: keycap-press 4s var(--ease-out) infinite;
+}
+.keycap.is-paused span { animation-play-state: paused; }
+@keyframes keycap-press {
+  0%, 62%, 82%, 100% { transform: rotateX(42deg) rotateZ(24deg) translate3d(0, 0, 0); }
+  68%, 74% { transform: rotateX(42deg) rotateZ(24deg) translate3d(0, 0, -16px); }
+}
+@media (max-width: 1047px) { .keycap { display: none; } }
+
+/* Reveals swing up from the page instead of sliding. */
+@media (scripting: enabled) and (prefers-reduced-motion: no-preference) {
+  .motion .card[data-reveal]:not(.is-in), .motion .step[data-reveal]:not(.is-in) {
+    transform: perspective(1100px) translateY(48px) rotateX(-18deg);
+  }
+  .card[data-reveal], .step[data-reveal] { transform-origin: 50% 100%; }
+}

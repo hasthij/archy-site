@@ -168,9 +168,11 @@
     var header = document.querySelector(".site-header");
     var parallax = Array.prototype.slice.call(document.querySelectorAll("[data-parallax]"));
     var cta = document.querySelector(".cta");
+    var rises = Array.prototype.slice.call(document.querySelectorAll("[data-rise]"));
     var track = document.querySelector(".ticker__track");
     var tAnim = null;
     var clamp = function (v, a, b) { return Math.max(a, Math.min(b, v)); };
+    var RISE_DEG = 26;
     var lastY = window.scrollY, vel = 0, raf = 0;
 
     var frame = function () {
@@ -193,6 +195,12 @@
         if (r.bottom < -200 || r.top > vh + 200) return;
         el.style.setProperty("--py", (-(r.top + r.height / 2 - vh / 2) * parseFloat(el.getAttribute("data-parallax"))).toFixed(1));
       });
+      // Editor screenshot: leans back on the way in, lies flat once it is in view.
+      // Measured on the parent, so the element's own tilt never feeds back into the value.
+      rises.forEach(function (el) {
+        var top = el.parentNode.getBoundingClientRect().top;
+        el.style.setProperty("--rise", (clamp((top - vh * 0.15) / (vh * 0.75), 0, 1) * RISE_DEG).toFixed(2));
+      });
       if (cta) {
         var cr = cta.getBoundingClientRect();
         var p = clamp((vh - cr.top) / (vh * 0.75), 0, 1);
@@ -211,11 +219,21 @@
 
     // Pointer-only polish (mouse / trackpad, not touch).
     if (window.matchMedia("(hover: hover) and (pointer: fine)").matches) {
-      document.querySelectorAll(".card").forEach(function (card) {
-        card.addEventListener("pointermove", function (e) {
-          var r = card.getBoundingClientRect();
-          card.style.setProperty("--mx", (e.clientX - r.left) + "px");
-          card.style.setProperty("--my", (e.clientY - r.top) + "px");
+      // 3D tilt toward the pointer. Wide blocks tilt less, so their far edge moves about as much.
+      document.querySelectorAll(".card, .step, .appshots figure, .testers__panel").forEach(function (el) {
+        el.classList.add("tilt");
+        el.addEventListener("pointermove", function (e) {
+          var r = el.getBoundingClientRect();
+          var x = e.clientX - r.left, y = e.clientY - r.top;
+          var max = clamp(2600 / r.width, 3, 8);
+          el.style.setProperty("--mx", x + "px");
+          el.style.setProperty("--my", y + "px");
+          el.style.setProperty("--tx", ((0.5 - y / r.height) * max).toFixed(2));
+          el.style.setProperty("--ty", ((x / r.width - 0.5) * max).toFixed(2));
+        });
+        el.addEventListener("pointerleave", function () {
+          el.style.setProperty("--tx", 0);
+          el.style.setProperty("--ty", 0);
         });
       });
       document.querySelectorAll(".btn--lg, .btn--xl").forEach(function (b) {
@@ -229,8 +247,8 @@
       if (hero && stack) {
         hero.addEventListener("pointermove", function (e) {
           var r = hero.getBoundingClientRect();
-          stack.style.setProperty("--rx", (-((e.clientY - r.top) / r.height - 0.5) * 5).toFixed(2));
-          stack.style.setProperty("--ry", (((e.clientX - r.left) / r.width - 0.5) * 7).toFixed(2));
+          stack.style.setProperty("--rx", (-((e.clientY - r.top) / r.height - 0.5) * 9).toFixed(2));
+          stack.style.setProperty("--ry", (((e.clientX - r.left) / r.width - 0.5) * 14).toFixed(2));
         });
         hero.addEventListener("pointerleave", function () { stack.style.setProperty("--rx", 0); stack.style.setProperty("--ry", 0); });
       }
