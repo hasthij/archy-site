@@ -112,8 +112,8 @@
           <li><strong>Window</strong> captures only the game, so popups never appear. <strong>Screen</strong> captures the whole monitor, for games that can't be captured as a window (pick which screen, like a screenshare).</li>
           <li><strong>Capture method</strong> (top bar): <em>Auto</em> uses Desktop Duplication for exclusive-fullscreen games (Minecraft and the like) and Windows capture for everything else. You can force either one.</li>
           <li>If the cursor is missing in a clip, or a game's clip freezes, switch the capture method. Archy also suggests it.</li>
-          <li>Archy never injects into a game, so it is safe to run alongside anti-cheat.</li>
-          <li><strong>Efficiency mode</strong> (on by default) keeps Archy on efficiency cores at low priority, so your game keeps the fast ones. On integrated graphics, raise <strong>Recorder GPU priority</strong> if clips look choppy.</li>
+          <li>Archy never injects into a game. Anti-cheat rules differ, so we can't promise every one.</li>
+          <li><strong>Efficiency mode</strong> (on by default) runs Archy at low priority and, on CPUs with efficiency cores, keeps it on those. On integrated graphics, raise <strong>Recorder GPU priority</strong> if clips look choppy.</li>
           <li><strong>Discord status</strong> (on by default) shows Archy and the game you're clipping on your Discord profile. Turn off <strong>Show Archy on your Discord status</strong> if you'd rather not.</li>
         </ul>
       </section>
@@ -121,7 +121,7 @@
       <section class="chapter" id="quality">
         <h2><span class="chapter__num">05</span>Quality and size</h2>
         <ul>
-          <li><strong>Quality:</strong> 360p up to 1440p. <strong>720p</strong> is the recommended balance, about 19 MB per 30 seconds.</li>
+          <li><strong>Quality:</strong> 360p up to 1440p. <strong>720p</strong> is the recommended balance, about 25 MB per 30 seconds.</li>
           <li><strong>Frame rate:</strong> 24 to 144 fps. <strong>60</strong> is recommended; lower is less work for weak PCs. 120 and 144 need a monitor that fast; if your graphics chip can't record that fast, Archy uses 60.</li>
           <li><strong>Format:</strong> H.264, HEVC or AV1 in MP4, encoded on your graphics chip's own video engine (Intel Quick Sync, NVIDIA NVENC or AMD AMF).</li>
           <li><strong>Audio tracks:</strong> turn each on or off, pick the speakers or headphones to record from, and set the audio bitrate. You get everything you heard with your mic mixed in, plus the game alone, Discord alone, your mic alone and other apps.</li>

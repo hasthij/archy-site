@@ -1057,15 +1057,7 @@ kbd {
 }
 
 /* ---------- Why / trust / testers sections ---------- */
-.why { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 56px; align-items: start; }
-.vs { width: 100%; border-collapse: collapse; font: 500 16px/1.4 var(--sans); border: 2px solid var(--ink); background: var(--band); }
-.vs th, .vs td { text-align: left; padding: 14px 16px; border-bottom: 1px solid var(--rule-2); vertical-align: top; }
-.vs thead th { font: 600 12px/1 var(--mono); letter-spacing: .1em; text-transform: uppercase; color: var(--label); border-bottom: 2px solid var(--ink); }
-.vs tbody th { font-weight: 700; color: var(--ink); width: 34%; }
-.vs td { color: var(--label); }
-.vs .vs__us { background: var(--accent); color: var(--on-accent); font-weight: 700; border-bottom-color: rgba(255, 255, 255, .28); }
-.vs thead .vs__us { color: var(--on-accent); }
-.vs tr:last-child > * { border-bottom: 0; }
+.why { max-width: 720px; }
 .why__list { display: flex; flex-direction: column; list-style: none; margin: 0; padding: 0; }
 .why__list li { display: grid; grid-template-columns: 56px minmax(0, 1fr); gap: 12px; padding: 20px 0; border-top: 1px solid var(--rule-2); }
 .why__list li:first-child { border-top: 2px solid var(--ink); }
@@ -1088,11 +1080,10 @@ kbd {
 .testers__tip b { color: var(--hud-text); font-weight: 600; }
 
 @media (max-width: 960px) {
-  .why, .testers { grid-template-columns: 1fr; gap: 32px; }
+  .testers { grid-template-columns: 1fr; gap: 32px; }
 }
 @media (max-width: 720px) {
-  .vs th, .vs td { padding: 12px; }
-}
+  }
 @media (max-width: 1047px) and (min-width: 721px) { #trust .card:nth-child(3) { grid-column: 1 / -1; } }
 
 /* Editor showcase: real app screenshots in a square 2px frame */

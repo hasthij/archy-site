@@ -55,19 +55,19 @@ JSON-LD use it; swap them (and recompute the JSON-LD CSP hash) if a custom domai
 
 - Download URL (always the newest installer):
   `https://github.com/hasthij/Archy/releases/latest/download/Archy-Setup.exe`
-  (~12 MB; the installer also fetches FFmpeg and the voice model).
+  (~37 MB; the installer also fetches FFmpeg and the voice model).
 - Windows 10 version 2004 or newer, 64-bit. No account. Nothing uploaded; the only
   network use is an optional update check against GitHub.
 - Encodes on the GPU's own video engine: Intel Quick Sync, NVIDIA NVENC, AMD AMF.
   Measured in Roblox on an Intel iGPU: about 2–3% FPS cost.
-- H.264, HEVC or AV1 in MP4; 360p–1440p; 24–144 fps. ~19 MB per 30 s at 720p. A built-in compressor shrinks big clips; call it "compressor", no size limits or numbers.
-- F8 saves the last 30 s, Shift+F8 the last 60 s; saves in well under a second.
+- H.264, HEVC or AV1 in MP4; 360p–1440p; 24–144 fps. ~25 MB per 30 s at 720p. A built-in compressor shrinks big clips; call it "compressor", no size limits or numbers.
+- F8 saves the last 30 s, Shift+F8 the last 60 s; saves in about a second. No unverifiable claims about other clippers.
 - Voice clipping ("Archer, clip that"): on-device keyword spotting, hold-to-talk
   calibration, a live test with a confidence rating.
 - Up to 4 audio tracks: everything, game, Discord, mic — separate volumes.
 - Editor: trim, per-source volume, up to 3 text / image / video / audio tracks,
   export MP4 or GIF, save or copy to clipboard.
-- Windows Graphics Capture; never injects into games (anti-cheat safe).
+- Windows Graphics Capture; never injects into games (do not claim "anti-cheat safe").
 - Light and dark app themes (v0.4.0).
 - Real screenshots/benchmark chart don't exist yet: leave clearly marked
   placeholders like `[Screenshot: clip library]` for the user to fill.
@@ -120,7 +120,7 @@ state, keyframes play the loop, `[data-live]` blocks pause off screen.
   from the mock-UI scenes of `C:/Main/Archy/promo/archy-promo-desktop.mp4`. `main.js`
   plays them only on screen and never with reduced motion (poster stays). CSP has `media-src 'self'`.
   Swap in real app recordings later at the same 5:4 size (750×600).
-- Home page also has Why Archy (comparison table), How to use (hotkey card), Trust (no fake testimonials: open-source proof) and Testers wanted sections (Dec 2026).
+- Home page also has Why Archy (three points; the comparison table was removed as unverifiable), How to use (hotkey card), Trust (no fake testimonials: open-source proof) and Testers wanted sections (Dec 2026).
 - Dec 2026: the home Specs table and text-only editor list were replaced by a screenshot showcase (`#editor`);
   the full editor tour lives in `editor.html`, which is the "Editor" nav tab on every page (there is no Specs tab).
   Its `media/editor-*.webp` shots are the real app UI running a sample clip; reshoot them when the editor changes.

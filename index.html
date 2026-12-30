@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-JUHbPS2iOJlWlcTJ4ZLuoKA/K3RlXP3xw2gKWtTbIIA='; style-src 'self'; font-src 'self'; img-src 'self'; media-src 'self'; connect-src 'self' https://api.github.com; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-84un4hgKpCXPmAUrGR9uww2ltEiW1/aYpGPDTWsg6Y8='; style-src 'self'; font-src 'self'; img-src 'self'; media-src 'self'; connect-src 'self' https://api.github.com; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Archy: free game clipper for Windows. Never miss the clip.</title>
@@ -30,7 +30,7 @@
 <link rel="preload" href="fonts/archivo-latin-var.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/ibm-plex-mono-latin-600.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="styles.css">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","name":"Archy","url":"https://archy-site-eta.vercel.app/"},{"@type":"SoftwareApplication","name":"Archy","description":"Free, open-source, local-first game clipper for Windows. Press F8 or say a phrase to save the last 30 seconds of gameplay, encoded on the graphics chip's own video engine.","applicationCategory":"MultimediaApplication","operatingSystem":"Windows 10 version 2004 or newer, 64-bit","url":"https://archy-site-eta.vercel.app/","downloadUrl":"https://github.com/hasthij/Archy/releases/latest/download/Archy-Setup.exe","fileSize":"37MB","license":"https://www.apache.org/licenses/LICENSE-2.0","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"Hasthi"},"codeRepository":"https://github.com/hasthij/Archy","image":"https://archy-site-eta.vercel.app/og.png","screenshot":"https://archy-site-eta.vercel.app/media/editor-full.webp"},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is it safe with anti-cheat?","acceptedAnswer":{"@type":"Answer","text":"Archy never injects anything into a game. It records with Windows' own capture (Windows Graphics Capture, or Desktop Duplication for exclusive-fullscreen games), which reads the picture from the outside, so it's safe to run alongside anti-cheat."}},{"@type":"Question","name":"Will it slow my game down?","acceptedAnswer":{"@type":"Answer","text":"Barely. Archy encodes on the graphics chip's own video engine instead of the parts that draw your game, keeps to efficiency cores at low priority, and records nothing when no game is open. Measured in Roblox on an Intel iGPU, the cost was about 2–3% FPS."}},{"@type":"Question","name":"Does it work with fullscreen games like Minecraft?","acceptedAnswer":{"@type":"Answer","text":"Yes. The capture method is set to Auto: exclusive-fullscreen games are recorded with Desktop Duplication, everything else with Windows Graphics Capture. You can force either one, and Archy suggests switching if a game's clip freezes or the cursor is missing."}},{"@type":"Question","name":"Where do my clips go? Does it upload anything?","acceptedAnswer":{"@type":"Answer","text":"Clips are saved to Videos\\Archy as ordinary MP4 files (you can pick another folder). Nothing is uploaded and there's no account; voice clipping runs on your PC too. Archy only goes online to download things from GitHub: parts of the install, updates (automatic by default, and you can turn them off) and optional speech or cut-out models."}},{"@type":"Question","name":"Why does Windows warn me about the installer?","acceptedAnswer":{"@type":"Answer","text":"The installer isn't code-signed. A code-signing certificate costs hundreds of dollars every year, which is a lot for a free hobby project, so Windows SmartScreen doesn't recognise Archy yet and may show “Windows protected your PC”. Click More info, then Run anyway. If the exe is blocked or deleted anyway, get the zip: it holds the installer plus a portable folder (run archy.exe, no install). Only download Archy from its GitHub releases; the full source is there too, so you can read it or build it yourself."}},{"@type":"Question","name":"Is it really free?","acceptedAnswer":{"@type":"Answer","text":"Yes. Archy is open source under the Apache 2.0 licence. No ads, no subscription, no account. The code is on GitHub."}}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","name":"Archy","url":"https://archy-site-eta.vercel.app/"},{"@type":"SoftwareApplication","name":"Archy","description":"Free, open-source, local-first game clipper for Windows. Press F8 or say a phrase to save the last 30 seconds of gameplay, encoded on the graphics chip's own video engine.","applicationCategory":"MultimediaApplication","operatingSystem":"Windows 10 version 2004 or newer, 64-bit","url":"https://archy-site-eta.vercel.app/","downloadUrl":"https://github.com/hasthij/Archy/releases/latest/download/Archy-Setup.exe","fileSize":"37MB","license":"https://www.apache.org/licenses/LICENSE-2.0","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"Hasthi"},"codeRepository":"https://github.com/hasthij/Archy","image":"https://archy-site-eta.vercel.app/og.png","screenshot":"https://archy-site-eta.vercel.app/media/editor-full.webp"},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is it safe with anti-cheat?","acceptedAnswer":{"@type":"Answer","text":"Archy never injects anything into a game. It records with Windows' own capture (Windows Graphics Capture, or Desktop Duplication for exclusive-fullscreen games), which reads the picture from the outside. That avoids what anti-cheat usually looks for, but we haven't tested every anti-cheat and can't promise it."}},{"@type":"Question","name":"Will it slow my game down?","acceptedAnswer":{"@type":"Answer","text":"A little. Archy encodes on the graphics chip's own video engine instead of the parts that draw your game, keeps to efficiency cores (on CPUs that have them) at low priority, and records nothing when no game is open. Measured in Roblox on an Intel iGPU, the cost was about 2–3% FPS."}},{"@type":"Question","name":"Does it work with fullscreen games like Minecraft?","acceptedAnswer":{"@type":"Answer","text":"Yes. The capture method is set to Auto: exclusive-fullscreen games are recorded with Desktop Duplication, everything else with Windows Graphics Capture. You can force either one, and Archy suggests switching if a game's clip freezes or the cursor is missing."}},{"@type":"Question","name":"Where do my clips go? Does it upload anything?","acceptedAnswer":{"@type":"Answer","text":"Clips are saved to Videos\\Archy as ordinary MP4 files (you can pick another folder). Nothing is uploaded and there's no account; voice clipping runs on your PC too. Archy only goes online to download things from GitHub: parts of the install, updates (automatic by default, and you can turn them off) and optional speech or cut-out models."}},{"@type":"Question","name":"Why does Windows warn me about the installer?","acceptedAnswer":{"@type":"Answer","text":"The installer isn't code-signed. A code-signing certificate costs hundreds of dollars every year, which is a lot for a free hobby project, so Windows SmartScreen doesn't recognise Archy yet and may show “Windows protected your PC”. Click More info, then Run anyway. If the exe is blocked or deleted anyway, get the zip: it holds the installer plus a portable folder (run archy.exe, no install). Only download Archy from its GitHub releases; the full source is there too, so you can read it or build it yourself."}},{"@type":"Question","name":"Is it really free?","acceptedAnswer":{"@type":"Answer","text":"Yes. Archy is open source under the Apache 2.0 licence. No ads, no subscription, no account. The code is on GitHub."}}]}]}</script>
 <script src="main.js" defer></script>
 </head>
 <body>
@@ -76,7 +76,7 @@
       <p class="hero__meta hero__in hero__in--4">Windows 10 (2004+) or 11, 64-bit · <span data-latest="version">latest version</span> · <span data-latest="exe-size">~37 MB</span> · No account · <a href="https://github.com/hasthij/Archy/releases/latest" data-asset="zip">Portable zip</a> <span class="paren" data-latest="zip-size"></span></p>
       <ul class="hero__proof hero__in hero__in--4" aria-label="At a glance">
         <li><b>≈2–3%</b><span>FPS cost</span></li>
-        <li><b>&lt;1 s</b><span>to save a clip</span></li>
+        <li><b>30 s</b><span>kept ready</span></li>
         <li><b>$0</b><span>open source</span></li>
       </ul>
     </div>
@@ -98,7 +98,7 @@
           <span class="demo__empty">NEXT CLIP APPEARS HERE</span>
           <div class="demo__toast">
             <span class="demo__thumb"><i></i></span>
-            <span class="demo__toast-text"><b>Clip saved · 30 s</b><span>720p · about 19 MB · copied · compress and send</span></span>
+            <span class="demo__toast-text"><b>Clip saved · 30 s</b><span>720p · about 25 MB · copied · compress and send</span></span>
           </div>
         </div>
         <i class="demo__flash" aria-hidden="true"></i>
@@ -119,8 +119,8 @@
   <!-- Ticker -->
   <div class="ticker" aria-hidden="true" data-live>
     <div class="ticker__track">
-      <span>NO ACCOUNT</span><span>NOTHING UPLOADED</span><span>NVIDIA NVENC</span><span>INTEL QUICK SYNC</span><span>AMD AMF</span><span>OPEN SOURCE · APACHE-2.0</span><span>ANTI-CHEAT SAFE</span><span>UP TO 144 FPS</span>
-      <span>NO ACCOUNT</span><span>NOTHING UPLOADED</span><span>NVIDIA NVENC</span><span>INTEL QUICK SYNC</span><span>AMD AMF</span><span>OPEN SOURCE · APACHE-2.0</span><span>ANTI-CHEAT SAFE</span><span>UP TO 144 FPS</span>
+      <span>NO ACCOUNT</span><span>NOTHING UPLOADED</span><span>NVIDIA NVENC</span><span>INTEL QUICK SYNC</span><span>AMD AMF</span><span>OPEN SOURCE · APACHE-2.0</span><span>NO GAME INJECTION</span><span>UP TO 144 FPS</span>
+      <span>NO ACCOUNT</span><span>NOTHING UPLOADED</span><span>NVIDIA NVENC</span><span>INTEL QUICK SYNC</span><span>AMD AMF</span><span>OPEN SOURCE · APACHE-2.0</span><span>NO GAME INJECTION</span><span>UP TO 144 FPS</span>
     </div>
   </div>
 
@@ -128,7 +128,7 @@
   <section class="wrap section" id="features" aria-labelledby="features-title">
     <div class="section__head" data-reveal>
       <p class="eyebrow">WHAT YOU GET</p>
-      <h2 class="section__title" id="features-title">Everything a clipper should do. <span class="muted">Nothing it shouldn't.</span></h2>
+      <h2 class="section__title" id="features-title">Clip, sort, edit. <span class="muted">All on your PC.</span></h2>
     </div>
 
     <div class="bento">
@@ -137,7 +137,7 @@
         <div class="card__copy">
           <p class="eyebrow eyebrow--dark">PERFORMANCE</p>
           <h3 class="card__title">Costs about 2–3% FPS.</h3>
-          <p>Archy records on your graphics chip's own video engine (NVIDIA NVENC, Intel Quick Sync or AMD AMF), keeps off the cores your game uses, and records nothing when no game is running.</p>
+          <p>Archy records on your graphics chip's own video engine (NVIDIA NVENC, Intel Quick Sync or AMD AMF), stays on efficiency cores if your CPU has them, and records nothing when no game is running.</p>
           <p class="stat"><span>Measured in Roblox on an Intel iGPU.</span></p>
         </div>
         <div class="trace" aria-hidden="true">
@@ -148,7 +148,7 @@
             <polyline class="trace__archy" points="0,77.9 10,81.7 20,82.4 30,76.9 40,76.0 50,73.7 60,84.6 70,75.6 80,88.1 90,83.3 100,86.2 110,86.5 120,75.0 130,82.7 140,79.2 150,84.0 160,80.4 170,74.7 180,84.9 190,81.1 200,80.8 210,88.8 220,80.1 230,86.2 240,84.6 250,86.8 260,84.0 270,77.9 280,77.9 290,87.2 300,86.8 310,86.5 320,83.6 330,91.3 340,84.0 350,78.5 360,88.8 370,85.9 380,82.7 390,76.0 400,75.3 410,78.8 420,76.0 430,84.3 440,76.6 450,86.5 460,90.4 470,79.2 480,84.0 490,86.8 500,76.3 510,79.2 520,82.4 530,75.3 540,81.7 550,91.0 560,84.3"/>
           </svg>
           <div class="trace__cover"><i class="trace__scan"></i></div>
-          <div class="trace__legend"><span><i class="key key--alone"></i>Game alone</span><span><i class="key key--archy"></i>With Archy recording</span></div>
+          <div class="trace__legend"><span><i class="key key--alone"></i>Game alone</span><span><i class="key key--archy"></i>With Archy recording</span><span>Illustration, not data</span></div>
         </div>
       </article>
 
@@ -161,7 +161,7 @@
           <p class="voice__words"><span>“Archer,</span> <span>clip</span> <span>that”</span></p>
           <span class="voice__ok">HEARD · CLIP SAVED</span>
         </div>
-        <p>On-device keyword spotting that calibrates to how <em>you</em> say it, with a live test and a confidence rating. Your voice never leaves your PC.</p>
+        <p>On-device keyword spotting that calibrates to how <em>you</em> say it, with a live test and a confidence rating. It can miss, so F8 is always there. Your voice never leaves your PC.</p>
       </article>
 
       <!-- Audio -->
@@ -183,7 +183,7 @@
         <p class="eyebrow">COMPRESSOR</p>
         <h3 class="card__title">Too big? Shrink it.</h3>
         <div class="size" aria-hidden="true">
-          <div class="size__row"><span>clip.mp4</span><span class="size__num"><span class="size__a">19 MB</span><span class="size__b">smaller</span></span></div>
+          <div class="size__row"><span>clip.mp4</span><span class="size__num"><span class="size__a">25 MB</span><span class="size__b">smaller</span></span></div>
           <div class="size__bar"><i></i></div>
           <span class="size__btn">Compressor</span>
         </div>
@@ -223,9 +223,9 @@
       <!-- Private -->
       <article class="card" data-reveal>
         <p class="eyebrow">PRIVATE</p>
-        <h3 class="card__title">Yours alone. Anti-cheat safe.</h3>
+        <h3 class="card__title">Yours alone. Nothing injected.</h3>
         <svg class="card__icon" viewBox="0 0 48 48" aria-hidden="true"><rect x="9" y="21" width="30" height="21"/><path d="M16 21v-6a8 8 0 0 1 16 0v6"/><path class="card__icon-dot" d="M24 29v6"/></svg>
-        <p>No account, no server, no telemetry. Clips land in your Videos folder as ordinary MP4s. It only goes online to fetch its own updates and add-on models from GitHub. Nothing is ever injected into a game, so anti-cheat has nothing to object to.</p>
+        <p>No account, no server, no telemetry. Clips land in your Videos folder as ordinary MP4s. It only goes online to fetch its own updates and add-on models from GitHub. Nothing is ever injected into a game.</p>
       </article>
 
     </div>
@@ -239,24 +239,10 @@
         <h2 class="section__title" id="why-title">A clipper that stays <span class="muted">out of your way.</span></h2>
       </div>
       <div class="why">
-        <div class="why__table" data-reveal>
-          <table class="vs">
-            <caption class="sr-only">Archy compared with many other game clippers</caption>
-            <thead><tr><th scope="col"></th><th scope="col" class="vs__us">Archy</th><th scope="col">Many other clippers</th></tr></thead>
-            <tbody>
-              <tr><th scope="row">Account</th><td class="vs__us">None</td><td>Often required</td></tr>
-              <tr><th scope="row">Your clips</th><td class="vs__us">Stay on your PC</td><td>Often uploaded first</td></tr>
-              <tr><th scope="row">Inside your game</th><td class="vs__us">Never injected</td><td>Overlays and hooks are common</td></tr>
-              <tr><th scope="row">When no game is open</th><td class="vs__us">Records nothing</td><td>Often keeps running</td></tr>
-              <tr><th scope="row">Price</th><td class="vs__us">Free, Apache-2.0</td><td>Free tier, paid extras</td></tr>
-              <tr><th scope="row">Source code</th><td class="vs__us">Public on GitHub</td><td>Often closed</td></tr>
-            </tbody>
-          </table>
-        </div>
         <ol class="why__list" data-reveal-group>
-          <li><b>01</b><div><h3>It never misses the moment.</h3><p>The last 30 seconds are always buffered, so you clip what just happened instead of what you remembered to record.</p></div></li>
+          <li><b>01</b><div><h3>The last moments are ready.</h3><p>While a game is open, the last 30 seconds are buffered, so you clip what just happened instead of what you remembered to record.</p></div></li>
           <li><b>02</b><div><h3>Your game keeps its frames.</h3><p>Encoding runs on the graphics chip's own video engine, for about 2–3% FPS cost in our Roblox measurement.</p></div></li>
-          <li><b>03</b><div><h3>You can check every claim.</h3><p>The whole app is open source. If we say nothing is uploaded, you can read the code that proves it.</p></div></li>
+          <li><b>03</b><div><h3>The code is public.</h3><p>The whole app is open source. If we say nothing is uploaded, you can read the code that proves it.</p></div></li>
         </ol>
       </div>
     </div>
@@ -278,7 +264,7 @@
       <li class="step" data-reveal>
         <span class="step__num" aria-hidden="true"><span class="step__outline">02</span><span class="step__fill"><span>02</span></span></span>
         <h3>Hit <kbd>F8</kbd>, or just say it</h3>
-        <p>The last 30 seconds (or 60 with <kbd>Shift</kbd>+<kbd>F8</kbd>) are saved as an MP4 in well under a second. Or say “Archer, clip that”.</p>
+        <p>The last 30 seconds (or 60 with <kbd>Shift</kbd>+<kbd>F8</kbd>) are saved as an MP4 in about a second. Or say “Archer, clip that”.</p>
         <video class="shot" muted loop playsinline preload="none" poster="media/step-voice.webp" width="750" height="600" aria-label="Illustration: Archy hears “clip that” and shows a Clip saved notice for the last 30 seconds"><source src="media/step-voice.mp4" type="video/mp4"></video>
       </li>
       <li class="step" data-reveal>
@@ -352,7 +338,7 @@
       </article>
       <article class="card" data-reveal>
         <p class="eyebrow">NO TELEMETRY</p>
-        <h3 class="card__title">Nothing to leak.</h3>
+        <h3 class="card__title">Nothing sent to us.</h3>
         <p>No account, no server, no uploads. It goes online only to download updates and add-on models from GitHub. See the <a href="privacy.html">privacy policy</a>.</p>
       </article>
       <article class="card card--wide" data-reveal>
@@ -369,7 +355,7 @@
       <article class="card" data-reveal>
         <p class="eyebrow">ANTI-CHEAT</p>
         <h3 class="card__title">Reads from the outside.</h3>
-        <p>Windows' own capture reads the picture. Nothing is injected into your game, so anti-cheat has nothing to object to.</p>
+        <p>Windows' own capture reads the picture and nothing is injected into your game. Anti-cheat rules differ, so we can't promise every one.</p>
       </article>
     </div>
   </section>
@@ -429,11 +415,11 @@
     <div class="faq" data-reveal-group>
       <details class="qa">
         <summary>Is it safe with anti-cheat?</summary>
-        <div class="qa__a"><p>Archy never injects anything into a game. It records with Windows' own capture (Windows Graphics Capture, or Desktop Duplication for exclusive-fullscreen games), which reads the picture from the outside, so it's safe to run alongside anti-cheat.</p></div>
+        <div class="qa__a"><p>Archy never injects anything into a game. It records with Windows' own capture (Windows Graphics Capture, or Desktop Duplication for exclusive-fullscreen games), which reads the picture from the outside. That avoids what anti-cheat usually looks for, but we haven't tested every anti-cheat and can't promise it.</p></div>
       </details>
       <details class="qa">
         <summary>Will it slow my game down?</summary>
-        <div class="qa__a"><p>Barely. Archy encodes on the graphics chip's own video engine instead of the parts that draw your game, keeps to efficiency cores at low priority, and records nothing when no game is open. Measured in Roblox on an Intel iGPU, the cost was about 2–3% FPS.</p></div>
+        <div class="qa__a"><p>A little. Archy encodes on the graphics chip's own video engine instead of the parts that draw your game, keeps to efficiency cores (on CPUs that have them) at low priority, and records nothing when no game is open. Measured in Roblox on an Intel iGPU, the cost was about 2–3% FPS.</p></div>
       </details>
       <details class="qa">
         <summary>Does it work with fullscreen games like Minecraft?</summary>

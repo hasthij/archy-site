@@ -5,7 +5,7 @@
 - Requirements: 64-bit Windows 10 version 2004 or newer, or Windows 11.
 - Hotkeys: F8 saves the last 30 seconds, Shift+F8 the last 60 seconds.
 - Encoding: H.264, HEVC or AV1 in MP4 on the graphics chip's video engine (Intel Quick Sync, NVIDIA NVENC, AMD AMF). Measured in Roblox on an Intel iGPU: about 2-3% FPS cost.
-- Capture: Windows Graphics Capture, or Desktop Duplication for exclusive fullscreen. Archy never injects into games.
+- Capture: Windows Graphics Capture, or Desktop Duplication for exclusive fullscreen. Archy never injects into games (not tested against every anti-cheat).
 - Network use: downloads from GitHub only (parts of the install, updates that can be turned off, optional models).
 - The installer is not code-signed, so Windows SmartScreen may warn about it.
 
