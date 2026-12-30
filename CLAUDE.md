@@ -108,7 +108,7 @@ state, keyframes play the loop, `[data-live]` blocks pause off screen.
   local fallbacks ("Archivo Fallback" on Arial, "Plex Mono Fallback" on Consolas).
 - SEO: meta description, canonical, Open Graph/Twitter card (`og.png`, rendered
   from `design/og-card.html` with headless Chrome), JSON-LD SoftwareApplication,
-  `sitemap.xml` (no robots.txt: it only works at a domain root). All absolute URLs use `https://archy-site-eta.vercel.app/`;
+  `sitemap.xml`, `robots.txt`, `llms.txt` (keep its facts in step with the pages). The index JSON-LD includes a FAQPage copy of the on-page FAQ: update both together. All absolute URLs use `https://archy-site-eta.vercel.app/`;
   change them (index, privacy, 404, sitemap) if a custom domain is added.
 - GitHub Pages can't set response headers, so each page carries its CSP in a
   `<meta http-equiv>` tag. The CSP in index.html allows the JSON-LD block by its

@@ -1,0 +1,25 @@
+# Archy
+
+> Archy is a free, open-source (Apache-2.0), local-first game clipper for Windows. It keeps the last 30 seconds of a game ready to save: press F8 or say "Archer, clip that". No account, and nothing is uploaded.
+
+- Requirements: 64-bit Windows 10 version 2004 or newer, or Windows 11.
+- Hotkeys: F8 saves the last 30 seconds, Shift+F8 the last 60 seconds.
+- Encoding: H.264, HEVC or AV1 in MP4 on the graphics chip's video engine (Intel Quick Sync, NVIDIA NVENC, AMD AMF). Measured in Roblox on an Intel iGPU: about 2-3% FPS cost.
+- Capture: Windows Graphics Capture, or Desktop Duplication for exclusive fullscreen. Archy never injects into games.
+- Network use: downloads from GitHub only (parts of the install, updates that can be turned off, optional models).
+- The installer is not code-signed, so Windows SmartScreen may warn about it.
+
+## Pages
+
+- [Home](https://archy-site-eta.vercel.app/): features, how it works and FAQ
+- [Download](https://archy-site-eta.vercel.app/download.html): installer or portable zip
+- [How to clip](https://archy-site-eta.vercel.app/how-to.html): setup, hotkeys, voice clipping, quality and sharing
+- [Editor](https://archy-site-eta.vercel.app/editor.html): timeline, captions, text, transitions, zooms, 3D camera and export
+- [Troubleshooting](https://archy-site-eta.vercel.app/troubleshooting.html): fixes for voice, mic, capture and installer problems
+- [Changelog](https://archy-site-eta.vercel.app/changelog.html): release notes
+- [Privacy](https://archy-site-eta.vercel.app/privacy.html): what the website and the app do with data
+
+## Source
+
+- [GitHub repository](https://github.com/hasthij/Archy): source code and issues
+- [Latest release](https://github.com/hasthij/Archy/releases/latest): downloads
