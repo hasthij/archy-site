@@ -60,7 +60,7 @@ JSON-LD use it; swap them (and recompute the JSON-LD CSP hash) if a custom domai
   network use is an optional update check against GitHub.
 - Encodes on the GPU's own video engine: Intel Quick Sync, NVIDIA NVENC, AMD AMF.
   Measured in Roblox on an Intel iGPU: about 2–3% FPS cost.
-- H.264, HEVC or AV1 in MP4; 360p–1440p; 24–144 fps. ~19 MB per 30 s at 720p. The clip's Compress button shrinks big clips; don't quote a Discord size limit.
+- H.264, HEVC or AV1 in MP4; 360p–1440p; 24–144 fps. ~19 MB per 30 s at 720p. A built-in compressor shrinks big clips; call it "compressor", no size limits or numbers.
 - F8 saves the last 30 s, Shift+F8 the last 60 s; saves in well under a second.
 - Voice clipping ("Archer, clip that"): on-device keyword spotting, hold-to-talk
   calibration, a live test with a confidence rating.
@@ -88,7 +88,7 @@ except localhost. Privacy page and CSP (`connect-src 'self'`) were updated for i
 The user wanted a page that sells and markets the product, not a mockup copy. Headline is now
 "Never miss the clip."; hero is an animated demo (game -> rolling buffer -> F8 -> "Clip saved"
 toast), then a ticker, a bento feature grid (performance trace, voice waveform, audio meters,
-Discord compress, capture method, editor timeline, privacy), a struck-through "Free means
+compressor, capture method, editor timeline, privacy), a struck-through "Free means
 free" band, steps, specs, CTA, FAQ. Copy reflects released versions only (1.1.7 as of Dec 2026): check
 `changelog.html` and the app repo before claiming a feature. Animation base styles are the finished still
 state, keyframes play the loop, `[data-live]` blocks pause off screen.

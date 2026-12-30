@@ -820,7 +820,7 @@ kbd {
 .meters li:nth-child(2) i::after { animation-delay: -.5s } .meters li:nth-child(3) i::after { animation-delay: -1.2s } .meters li:nth-child(4) i::after { animation-delay: -.2s }
 @keyframes meter { 0% { transform: scaleX(.12); } 35% { transform: scaleX(.85); } 60% { transform: scaleX(.4); } 100% { transform: scaleX(.95); } }
 
-/* discord size */
+/* compressor */
 .size { display: flex; flex-direction: column; gap: 12px; padding: 18px; background: var(--page); border: 1px solid var(--rule); }
 .size__row { display: flex; justify-content: space-between; font: 600 13px/1 var(--mono); color: var(--ink); }
 .size__num { position: relative; display: inline-block; min-width: 58px; text-align: right; }
