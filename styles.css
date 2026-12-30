@@ -829,7 +829,6 @@ kbd {
 .size__b { color: var(--accent-deep); animation: size-b 6s linear infinite; }
 .size__bar { position: relative; height: 12px; background: var(--rule); }
 .size__bar i { position: absolute; inset: 0; background: var(--accent); transform: scaleX(.52); transform-origin: left; animation: size-fill 6s var(--ease-io) infinite; }
-.size__limit { position: absolute; left: 52%; top: -5px; bottom: -5px; width: 2px; background: var(--ink); }
 .size__btn { align-self: flex-start; padding: 8px 12px; border: 2px solid var(--ink); font: 700 13px/1 var(--sans); color: var(--ink); animation: size-btn 6s var(--ease-out) infinite; }
 @keyframes size-fill { 0%, 22% { transform: scaleX(1); } 40%, 88% { transform: scaleX(.52); } 100% { transform: scaleX(1); } }
 @keyframes size-a { 0%, 36% { opacity: 1; } 37%, 100% { opacity: 0; } }

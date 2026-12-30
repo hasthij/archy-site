@@ -6,7 +6,7 @@
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Fix voice, mic and capture problems · Archy help</title>
-<meta name="description" content="Fixes for Archy: voice clipping not reacting, missing tray icon, no mic in clips, Discord size limit, fullscreen capture problems and blocked installers.">
+<meta name="description" content="Fixes for Archy: voice clipping not reacting, missing tray icon, no mic in clips, clips too big to send, fullscreen capture problems and blocked installers.">
 <link rel="canonical" href="https://archy-site-eta.vercel.app/troubleshooting.html">
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#FFFFFF" media="(prefers-color-scheme: light)">
@@ -17,7 +17,7 @@
 <link rel="apple-touch-icon" href="brand/archy-icon-512.png?v=2">
 <meta property="og:type" content="article">
 <meta property="og:title" content="Fix voice, mic and capture problems · Archy help">
-<meta property="og:description" content="Fixes for Archy: voice clipping not reacting, missing tray icon, no mic in clips, Discord size limit, fullscreen capture problems and blocked installers.">
+<meta property="og:description" content="Fixes for Archy: voice clipping not reacting, missing tray icon, no mic in clips, clips too big to send, fullscreen capture problems and blocked installers.">
 <meta property="og:url" content="https://archy-site-eta.vercel.app/troubleshooting.html">
 <meta property="og:image" content="https://archy-site-eta.vercel.app/og.png">
 <meta property="og:image:width" content="1200">
@@ -59,7 +59,7 @@
       <details class="qa"><summary>Voice clipping doesn't react</summary><div class="qa__a"><p>Try these in order:</p><ol class="stepper"><li><strong>Calibrate.</strong> That fixes most cases: Audio → Voice clipping → Calibrate to your voice.</li><li>Check <strong>Audio → Microphone</strong> is the mic you talk into.</li><li>Check Windows mic access: Settings → Privacy &amp; security → Microphone. Turn on <em>Microphone access</em> and <em>Let desktop apps access your microphone</em>.</li><li>If Archy says the voice files are missing, run Archy-Setup.exe again to re-download them.</li></ol></div></details>
       <details class="qa"><summary>There's no tray icon after installing</summary><div class="qa__a"><p>Setup tells you if Archy didn't start. Antivirus is the usual cause: allow <code>archy.exe</code> in <code>%LOCALAPPDATA%\Programs\Archy</code>, then open Archy from the Start menu.</p></div></details>
       <details class="qa"><summary>My voice isn't in the clip</summary><div class="qa__a"><p>Turn on <strong>Audio → Your microphone</strong> and check the right mic is picked. Your voice is mixed into track 1, so every player hears it.</p></div></details>
-      <details class="qa"><summary>The clip is too big for Discord</summary><div class="qa__a"><p>Click <strong>Discord copy</strong> on the clip in Archy, or set <strong>Quality → Discord (10 MB)</strong> so new clips always fit.</p></div></details>
+      <details class="qa"><summary>The clip is too big for Discord</summary><div class="qa__a"><p>Click <strong>Compress</strong> on the clip in Archy, then send it over.</p></div></details>
       <details class="qa"><summary>The cursor is missing, or a game's clip freezes</summary><div class="qa__a"><p>Switch the <strong>capture method</strong> in the top bar. <em>Auto</em> uses Desktop Duplication for exclusive-fullscreen games and Windows capture for everything else; forcing the other one often fixes it. Archy also suggests the switch.</p></div></details>
       <details class="qa"><summary>Clips look choppy on integrated graphics</summary><div class="qa__a"><p>Raise <strong>Recorder GPU priority</strong> in settings (Equal is the default), or lower the frame rate or quality. 60 fps at 720p is the recommended balance.</p></div></details>
       <details class="qa"><summary>Windows or my antivirus blocks the installer</summary><div class="qa__a"><p>The installer isn't code-signed, so SmartScreen may say “Windows protected your PC”: click <strong>More info</strong>, then <strong>Run anyway</strong>. If the exe is still blocked or deleted, use the <a href="download.html#zip">zip</a>: unzip it and run <code>Archy-Setup.exe</code>, or open the <code>Portable</code> folder and run <code>archy.exe</code> with no install. Only download Archy from its <a href="https://github.com/hasthij/Archy/releases">GitHub releases</a>.</p></div></details>
