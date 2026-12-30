@@ -793,6 +793,18 @@ kbd {
 .card .trace { height: 190px; }
 .trace__legend { position: absolute; left: 10px; bottom: 10px; display: flex; flex-wrap: wrap; gap: 4px 18px; font: 500 11px/1 var(--mono); color: var(--hud-muted); }
 .trace__legend span { display: flex; align-items: center; gap: 7px; }
+/* light theme: the performance tile follows the page like its neighbours */
+@media (prefers-color-scheme: light) {
+  .card--dark {
+    --hud-bg: var(--band); --hud-text: var(--ink); --hud-caption: var(--body);
+    --hud-muted: var(--label); --hud-rule: var(--rule-2); --hud-alone: #8B96AD;
+    border-color: var(--rule-2);
+  }
+  .card--dark:hover { border-color: var(--accent); }
+  .card--dark .stat b { color: var(--ink); }
+  .card--dark .trace__scan { background: rgba(14, 19, 32, .35); }
+  .card--dark .trace__toast { background: var(--ink); color: #FFFFFF; }
+}
 
 /* voice */
 .voice { display: flex; flex-direction: column; gap: 14px; padding: 18px; background: var(--page); border: 1px solid var(--rule); }
