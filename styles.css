@@ -808,8 +808,9 @@ kbd {
 .card .trace { height: 190px; }
 .trace__legend { position: absolute; left: 10px; bottom: 10px; display: flex; flex-wrap: wrap; gap: 4px 18px; font: 500 11px/1 var(--mono); color: var(--hud-muted); }
 .trace__legend span { display: flex; align-items: center; gap: 7px; }
-/* light theme: the performance tile follows the page like its neighbours */
-:root:not([data-theme="dark"]) .card--dark {
+/* light theme: the performance tile and the testers checklist follow the page */
+:root:not([data-theme="dark"]) .card--dark,
+:root:not([data-theme="dark"]) .testers__panel {
   --hud-bg: var(--band); --hud-text: var(--ink); --hud-caption: var(--body);
   --hud-muted: var(--label); --hud-rule: var(--rule-2); --hud-alone: #8B96AD;
   border-color: var(--rule-2);

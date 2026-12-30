@@ -23,3 +23,7 @@
 
 - [GitHub repository](https://github.com/hasthij/Archy): source code and issues
 - [Latest release](https://github.com/hasthij/Archy/releases/latest): downloads
+
+## Licence change
+
+Yes. Versions up to 1.1.6 were released under GPL-3.0. From 1.1.7, released 26 December 2026, Archy is under Apache-2.0. Releases up to 1.1.6 stay under GPL-3.0, and FFmpeg, which Archy runs as a separate program, keeps its own GPL-3.0 licence.
