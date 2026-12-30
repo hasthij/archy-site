@@ -74,6 +74,10 @@ JSON-LD use it; swap them (and recompute the JSON-LD CSP hash) if a custom domai
 
 Brand: Archy's app icon is `design/archy.png` (blue `#4D8DFF` triangle "A").
 
+- Theme: `theme.js` (in `<head>`, not deferred) sets `data-theme` on `<html>` from the saved choice or the
+  system setting and adds the header light/dark button. Style dark mode with `:root[data-theme="dark"]`,
+  not `prefers-color-scheme` media queries.
+
 ## Deploying
 
 Vercel project imports `hasthij/archy-site`, Framework preset "Other", no build command, output
